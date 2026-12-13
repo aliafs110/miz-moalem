@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-12 07:59",
- "updated_fa": "2026-12-12 ساعت 07:59 (تهران)",
+ "updated": "2026-12-13 08:13",
+ "updated_fa": "2026-12-13 ساعت 08:13 (تهران)",
  "items": [
+  {
+   "title": "Webb finds purpose in teaching, inspiring young learners",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmNCTURBMmlvbmhiUGtfRE80T0RLZDdNOTF6dHBMY09jaElra19HMDctT1o2b3lubDZoZ0JubFNwWWNyaUFCRnA4Q3ktNVFUWHJVVnp5R2E3Yk5DaVZEd0ZWenlpZHFyMnM5b19OU2E0ekY2QlQ5RFpyUFJSM1VvZWVDSVZ6WUZIMHN2TzAxUEFLNVRkVjhwNHVpclE2MUU?oc=5",
+   "source": "LaGrange Daily News",
+   "summary": "",
+   "topic": "آموزش زبان به کودک",
+   "ts": 1797084307.0,
+   "date": "2026-12-12",
+   "fa_title": "وب به رسالت خود در آموزش پی برده و به یادگیرندگان خردسال انگیزه می‌بخشد",
+   "fa_summary": ""
+  },
   {
    "title": "The Friday Five: The Latest Child Care and Early Learning News",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rWmdlMVVBaFhFYW5FQ3hqSlRENWFPUHl5Mk0yNGxEbVdDdkZKRGxBUlUyaWhVR0FhWWZ2Q0hkaEt5cmt4X2pPSmNrMk9xbDQ0aF9GMTlWWkM1b3k3?oc=5",
@@ -55,6 +66,17 @@
    "ts": 1796985657.0,
    "date": "2026-12-11",
    "fa_title": "آیا آموزش در سال‌های نخست نتیجه‌بخش است؟",
+   "fa_summary": ""
+  },
+  {
+   "title": "Harcum College's Subarna Basu Wins National Dissertation Award, Presents Purposeful Play Research in London",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQkRwcE9wZFJIMlZkRG56V214bVEtM09CM1ZLWjl3RGdXckMydzlZeTZlMW1kSEdQRm5meTVMNUNBMVR0UEtmTzYyQWVCMVVnSWllTnVsQk5FWnNfcEJhV0hvb3RiR0hYV3lFbTNWdFdnaTE5TEVYaWdUc0ptQ0VGclBHd2NpZTZTR0VGSUxab291ZmJya2c?oc=5",
+   "source": "DELCO.Today",
+   "summary": "",
+   "topic": "آموزش کودک",
+   "ts": 1796984275.0,
+   "date": "2026-12-11",
+   "fa_title": "سوبارنا باسو از کالج هارکوم برنده جایزه ملی رساله دکتری شد و پژوهش خود درباره بازی هدفمند را در لندن ارائه کرد",
    "fa_summary": ""
   },
   {
@@ -168,6 +190,17 @@
    "fa_summary": ""
   },
   {
+   "title": "Why thousands of New York City families are choosing home schooling",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWVUZEpPdDZTdmFfSFJGYTRCN1dCdWJ4cXdPWkdGQUxTMWgtdXhpSnVobS1yZ2VkbnRHOFBfUThXUU5KWEdVQWpnemlwb0x3NzJCNGlpTzZoVG1vdXNHb0NhY19FVXVjOTJfVlppa05RdGNqU3VNMVNIRlA2a3piMDBDbTZZSUd6WnBPYlR5bVhhRGZwS3BWamh2RTNHQlE?oc=5",
+   "source": "Chalkbeat",
+   "summary": "",
+   "topic": "اوتیسم",
+   "ts": 1796859000.0,
+   "date": "2026-12-09",
+   "fa_title": "چرا هزاران خانواده در شهر نیویورک آموزش در خانه را انتخاب می‌کنند؟",
+   "fa_summary": ""
+  },
+  {
    "title": "Allen named Henry County Teacher of the Year",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3Z1ektLcVBEY3NBU2tZdG1mTjlpM0UxSC1MWE5pZm5sNUQxS3RMV0lHdnVyNDVxWDI5b0R4TjdBdm1WZmxqeGllRVJtel9uYV95YTNWZDRzaDM1Q0hIaTV3OGpYcm9CTEFuRHc0alpnQTZuMzJWZnFOenROakc5ZnRLUkU1RF9sd1hUd05ueTIwVGc2?oc=5",
    "source": "Henry County Enterprise",
@@ -268,13 +301,13 @@
   },
   {
    "title": "Major gift helps transform learning experience at Sarasota preschool",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMWxWTEczNmNiQU5xM1V5RnZFeEtsOVU5UGpkWmk1TGl0NlE4d3JJekdqRHpNSEJLQ25nUUZlekNkTWx6bGZYV0gwQjY4NGdXLUhnQ0dXU2hybEpKSzJQcDFwaWZIOVowOTczdjdjYm1EZ0FyNnd2RzZ0WWw2bEJOMFdFUXBaU0pFc1BtS1hGbTB0NWpWNnl2QXdjSlRYSWVxUXY4d0NhRXl4eVFsVEE5QmtpR2FXTFhXQllUZWVmdW9sd055bGFqXzdHR0dtbjY5M2w4Yk9kNU4?oc=5",
-   "source": "Sarasota Herald-Tribune",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45UXFhYnVMU25VVkZnOTdpUDdyWVVtbFZDUmV6c0JaNjBPOUVXOW5FR0dTQ3BqaXQtOGxXdEdWVzRKSVh2ZHRVWS1DN1p2RDNibGNfRkgxRVhTZ01Hb1FKWUhNV0l4a0NrZmdIa0Z2M285azdt?oc=5",
+   "source": "Bradenton Herald",
    "summary": "",
    "topic": "مونته‌سوری و رجیو",
-   "ts": 1796815800.0,
+   "ts": 1796817667.0,
    "date": "2026-12-09",
-   "fa_title": "کمک مالی چشمگیر، تجربه یادگیری را در یک پیش‌دبستانی در ساراسوتا متحول می‌کند",
+   "fa_title": "کمکی مالی چشمگیر به بهبود تجربه یادگیری در یک پیش‌دبستانی در ساراسوتا کمک می‌کند",
    "fa_summary": ""
   },
   {
@@ -377,6 +410,17 @@
    "fa_summary": ""
   },
   {
+   "title": "Allison Newman, Head of School, St. Thomas Episcopal School",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc3JMTXh6MXhJNy1TcEtBajJ0S283V3FSbkEzbzBqWDdFcFF5WkJjNGFnYjRqQ2VqVXduUnFJNFFwX3lxOUppak16Nzc1R3hWY1MzZXY5Y2lVNnNnQ0RRQ1JZS2JkeW9xbVJ6TFNjanNqbEg2ZFczVUxmbnp3QTZpS2p2c0JtQk1Lal9CUkR2bTZkMHozeENmeVJ3RjA?oc=5",
+   "source": "Capital Analytics Associates",
+   "summary": "",
+   "topic": "یادگیری بازی‌محور",
+   "ts": 1796749188.0,
+   "date": "2026-12-08",
+   "fa_title": "آلیسون نیومن، مدیر مدرسه اپیسکوپال سنت توماس",
+   "fa_summary": ""
+  },
+  {
    "title": "UF to lead program to help strengthen state's child care workforce",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5emQ1N3EwVjlTS2lDV1RQc3FiLTMtU2JVekVZRWctWjJEcm42M0stNEgzZzVpeWN0SzJ6ZEVtaFFhYXFEbGNoYnF2c2ZlZFBkSGYxV1hXNmc5RzFwLVpWcWZhTWZTYVRVVmtTRDczQ1E?oc=5",
    "source": "University of Florida",
@@ -429,6 +473,17 @@
    "ts": 1796730393.0,
    "date": "2026-12-08",
    "fa_title": "همه‌چیزتمام: مربی پیش‌دبستانیِ مانت پراسپکت از پرورش یادگیرندگان خردسال لذت می‌برد",
+   "fa_summary": ""
+  },
+  {
+   "title": "The Body at School: A Forgotten Dimension",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTUJTU1VpVXJWUFZOMGFYdjNoN0M4dF9XMkJGZm9YTTczbXZ3dEdvQk50TU5VOEg1VWtKdWpmX0sxVlpyeHlMaVZDcEpiYmJMekJYNkFNUFhSbmFYTldDbElQMVc0VlMzcktSR2FYQVF6elNXQ1B2WU1sY0w1M3Y2T0hlWXdsc0k?oc=5",
+   "source": "Université de Montpellier",
+   "summary": "",
+   "topic": "فنلاند",
+   "ts": 1796714760.0,
+   "date": "2026-12-08",
+   "fa_title": "بدن در مدرسه: بُعدی فراموش‌شده",
    "fa_summary": ""
   },
   {
@@ -510,13 +565,13 @@
   },
   {
    "title": "Romp n’ Roll Achieves Record-Breaking Sales Month as Demand for Kids’ Enrichment Classes and Play-Based Learning Grows",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQd3JQSzdzSXZ5eFBjaHhDdWZ0YmhLLUJwWDA4UUcxOVBxLUc0Ukt3VEthc3VqZmotUU85NVYzaU5JSXktSmF6TGlmUUNZVmRWRmh1em5vRVpRVE8zVUpLSjFYNUVVaGhTWi11SUxxbGFZYWdiNHFOUTU3TGVVcnhiVGUyWkVRaWhRTkVlMW1kWHV3eUljTzEzUU5kSG1XRDdUTFphbzlaY1dvRmpjUXRCTVdPWDdqVC1wQ2YxeElmck4tczAyU3ZFRU1fUW5aQVdTYUVZRG1JNFZFeDlpdVdtU0NicExCUm1yc2ZIdEkyRzhWT2M2eFpoWi1CRnNYQnUydXFhZ0Iydw?oc=5",
-   "source": "The Courier-Journal",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQallXbk9Wa2tfVXA3dUZCOXEycTRtN0ctT1VDemFNdjZuSGg2VDVCTUdiM3NjRnpwM3dubFgtQnZkZ1p6UkQ3NUp1d0RlUHFJVHpKTGp0T0Z4U3V2SWw1Y0s4Ni1fS3dtc204Q25IOW15NlJtMFZTWC15c1RQNGFTUlNlXzBHanl4b1FUU3dhMHZ1bUFkLXpzOFZVMEpxZ3VmNF94SmxhMUhOUE45RHlmcm5iWE1QY0hHMkZwWDRGMm82STJoc0NPSWNwUHhzTnhQQ3h2Y0I0eVl1NHJ6ckkwNzlPUG5YVHdmb1p2VG9EaHQ2VG0wMmFsX1FvRHZLZU1JcUE?oc=5",
+   "source": "El Paso Times",
    "summary": "",
    "topic": "یادگیری بازی‌محور",
-   "ts": 1796662483.0,
+   "ts": 1796662894.0,
    "date": "2026-12-07",
-   "fa_title": "رومپ اِن رول با افزایش تقاضا برای کلاس‌های غنی‌سازی کودکان و یادگیری بازی‌محور، رکورد فروش ماهانه خود را شکست",
+   "fa_title": "مجموعه روم اِن رول در پی افزایش تقاضا برای کلاس‌های غنی‌سازی کودکان و یادگیری مبتنی بر بازی، رکورد فروش ماهانه خود را شکست",
    "fa_summary": ""
   },
   {
@@ -583,6 +638,17 @@
    "ts": 1796605531.0,
    "date": "2026-12-07",
    "fa_title": "مرکز آموزشی جدید مونته‌سوری بیش از ۱۰۰ جایگاه تازه برای مراقبت از کودک در ویل فراهم می‌کند",
+   "fa_summary": ""
+  },
+  {
+   "title": "A N.J. high school student makes the case for teaching philosophy to kids | Opinion",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYU1laE9aOFFPQzJOMHgxM3U1RmczQjk4REkxYjcyazFWbjVsNU4xYnh0UW9KRXZVeGlrQVR0UVRXeFFhNS1HUkFNOFRJRXc5SFlCS0tsSFFwRXE5QnFQV3RUZ21KRU9RN09hbTZub0xQeFJxLVdEdzM4UzFhNE1hX0FOLTItNmRkU3dTQUVOaHctUV9XZ1M3dWVTNWM1RXNKbHkwT25hZEhLY1lLVlByUXU5aFNJVVYta1d3?oc=5",
+   "source": "NJ.com",
+   "summary": "",
+   "topic": "آموزش زبان به کودک",
+   "ts": 1796569200.0,
+   "date": "2026-12-06",
+   "fa_title": "یک دانش‌آموز دبیرستانی در نیوجرسی از آموزش فلسفه به کودکان دفاع می‌کند | دیدگاه",
    "fa_summary": ""
   },
   {
@@ -815,72 +881,6 @@
    "date": "2026-12-03",
    "fa_title": "دانشمندان مدار عصبی پنهانی را کشف کردند که اثر ورزش را افزایش می‌دهد",
    "fa_summary": "پژوهشی تازه نشان می‌دهد که مغز شاید عامل پنهان توانایی بدن برای افزایش استقامت از راه ورزش باشد. دانشمندان دریافتند فعال‌کردن یک مدار عصبی مشخص، فواید تمرین بدنی را افزایش می‌دهد؛ درحالی‌که غیرفعال‌کردن آن مانع افزایش بیشتر استقامت می‌شود."
-  },
-  {
-   "title": "Helen Keller Services to bring preschools for children who are blind, have other needs to Long Island",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLXZQYU5zQ2Z4Z1dISzRKMkFXb3ZnaC1nTXVmVW5JVGV4YU84clNVcGRPLWc4R044ZzVfeWJyU0ZOX0tjUUZnWjhydXJfQ1UwNnU0RE4tZEZzQ3dVZXo3UFpQNlhNVmhxeEYzZF8ySkx0V19JZDUzWE5WMElGbU5QUGlybXVzN29MQ056MVh5X0dub1NZc3c?oc=5",
-   "source": "Newsday",
-   "summary": "",
-   "topic": "اوتیسم",
-   "ts": 1796340473.0,
-   "date": "2026-12-03",
-   "fa_title": "خدمات هلن کلر، پیش‌دبستانی‌هایی برای کودکان نابینا و کودکان با نیازهای دیگر در لانگ‌آیلند راه‌اندازی می‌کند",
-   "fa_summary": ""
-  },
-  {
-   "title": "California Builds Early Childhood Teacher Pipeline For TK",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMHFuS0UxVzZ6RzVkX2hZcWtYMlJaS2E1LVhuc1dvSUIySzd4TUpsU0E1QVFqbjNwV0R6U2dFeGtnVXhWa1JBRy02VV9GeTNSQXpLVEZ2N285Qk1DU1g5ZVYtOWFYeXU3dHFPNWExTFllajE5NFFES2dSUmp0T1h4bGRseGloN245OGlrRVRuSnUyai1UZU5WX2FEVDdqMVlsTHNENDBsTGxmcUZ2T2ZldGN6ZzQwdE9PcXBoTmNvY0pWR2lUd3ZV?oc=5",
-   "source": "The Sacramento Observer",
-   "summary": "",
-   "topic": "آموزش زبان به کودک",
-   "ts": 1796326630.0,
-   "date": "2026-12-03",
-   "fa_title": "کالیفرنیا مسیر پرورش معلمان آموزش پیش‌دبستانیِ انتقالی را گسترش می‌دهد",
-   "fa_summary": ""
-  },
-  {
-   "title": "How you can support inclusive early learning for Birmingham children",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMmxXQ3BZLUF5UGlPRGhQTVpYUl9YbEdsX3Vvbnp0elU0NXkyV1BnRGNEajlkR0RUT0wxaFlaSGU3SE9OVHkxNXpkcDljZGVLd2cxMi1uaHRzT0RHQnRtdVFuck5MWEpMOFZpSFBpS3RRYW9HQWFFTTRPcEJ3SldETWpfbmY5Rl9JMDM1bUNIbTNXMjI0STlFZzJwWTEyRjU5aFE?oc=5",
-   "source": "Bham Now",
-   "summary": "",
-   "topic": "یادگیری بازی‌محور",
-   "ts": 1796326132.0,
-   "date": "2026-12-03",
-   "fa_title": "چگونه می‌توانید از یادگیری فراگیر در سال‌های آغازین کودکیِ کودکان بیرمنگام حمایت کنید",
-   "fa_summary": ""
-  },
-  {
-   "title": "YWCA to open early childhood education center in downtown St. Louis' Gateway South project",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOclJ5V05xWDd2Rmk4aXcyYkJCcGw3Y3RMZzVpeG5xQUxZRUVHNDRIWGxfVjZqTkJCNTVTWEJMNWRjNHRDTnlaYjQ0Ylpwc2ljRFdnY1ZadjhJQTV2bXdjZWdBb1BLdkxxNUFsUVFnT2drcl95eFNHTG4xb1NpYy1kVGROWHQ4NEY3NmVGcWVMbm5rTkQzTXBKakhB?oc=5",
-   "source": "STLtoday.com",
-   "summary": "",
-   "topic": "فنلاند",
-   "ts": 1796325900.0,
-   "date": "2026-12-03",
-   "fa_title": "انجمن وای‌دبلیوسی‌ای در قالب پروژهٔ گیت‌وی ساوث، مرکز آموزش کودکیِ اولیه‌ای در مرکز شهر سنت‌لوئیس افتتاح می‌کند",
-   "fa_summary": ""
-  },
-  {
-   "title": "Federal Reading Policy: Where We’ve Been and Where We’re Headed",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUozeW84cEVrQ0JLMzVuWVZyRHY4aWRtaFZJZDNPSGUtdXg2eDVsQ0d0VTl1NXpheXlURTItZGlNTnR1NndQOTFUemp2OWRCVzBaMHVZNWJLMlB0ZjFDME5fdHBlaWtURGhtVDNwc1ZvTEYzc283c3J0SGVNNjJQQW1ZZ2NBZmF6X0VlNXBnNTFiRGx1ZzV1bnJjeE5MT21sOGM0bg?oc=5",
-   "source": "Bipartisan Policy Center",
-   "summary": "",
-   "topic": "رشد کودک",
-   "ts": 1796324926.0,
-   "date": "2026-12-03",
-   "fa_title": "سیاست فدرال سوادخواندن: از کجا آمده‌ایم و به کجا می‌رویم",
-   "fa_summary": ""
-  },
-  {
-   "title": "Private Schools in Indianapolis: Grades, Locations and 2026-27 Tuition",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aU1FxTkRyc01xSjlZU19sWDh1ajl2Sld0RWpZWUNOdkhfN3pjalNxc2dzNV93UDhyQUwwT09MTVI5V1Bxbi1pZks4bjdsZGpJU21HYVB5cUFqdFFfQXhPcG93?oc=5",
-   "source": "Indy's Child Magazine",
-   "summary": "",
-   "topic": "مونته‌سوری و رجیو",
-   "ts": 1796323374.0,
-   "date": "2026-12-03",
-   "fa_title": "مدارس غیردولتی ایندیاناپولیس: پایه‌های تحصیلی، موقعیت مکانی و شهریهٔ سال تحصیلی ۲۰۲۶–۲۰۲۷",
-   "fa_summary": ""
   }
  ],
  "daily": null
