@@ -1,7 +1,7 @@
 // Offline-first: the app opens instantly from the phone's cache, even without VPN or internet.
 // New versions are downloaded quietly in the background and used on the next open.
 const C="teacher-v16";
-const FILES=["./","index.html","manifest.json","apple-touch-icon.png","icon-192.png","icon-512.png","news.json","js/ai3.js","js/app-1.js","js/app-2.js","js/app-3.js","js/app-4.js","js/app-5.js","js/app-6.js","js/app-7.js","js/app-end.js","js/base-1.js","js/base-2.js","js/base-3.js"];
+const FILES=["./","index.html","manifest.json","apple-touch-icon.png","icon-192.png","icon-512.png","news.json","js/ai3.js","js/ai4.js","js/app-1.js","js/app-2.js","js/app-3.js","js/app-4.js","js/app-5.js","js/app-6.js","js/app-7.js","js/app-end.js","js/base-1.js","js/base-2.js","js/base-3.js"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).catch(()=>{}));self.skipWaiting()});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))));self.clients.claim()});
 function timeout(ms){return new Promise((_,rej)=>setTimeout(()=>rej(new Error("timeout")),ms));}
