@@ -99,6 +99,15 @@ export async function onRequest({ request: req, env }) {
   try {
     if (p === "/" || p === "/ping") return J({ ok: true, ai: !!env.AI, gemini: !!env.GEMINI_API_KEY });
     if (!env.AI) return J({ error: "Workers AI binding missing" }, 500);
+    if (p === "/aitest") {
+      const out = {};
+      for (const m of TEXT_MODELS) {
+        const t0 = Date.now();
+        try { const r = await env.AI.run(m, { messages: [{ role: "user", content: "Say hello in Persian in 5 words. Return JSON {\"t\":\"...\"}" }], max_tokens: 100 }); out[m] = { ms: Date.now() - t0, type: typeof r.response, r: JSON.stringify(r).slice(0, 300) }; }
+        catch (e) { out[m] = { ms: Date.now() - t0, error: String(e.message || e) }; }
+      }
+      return J(out);
+    }
     if (p === "/ai" && req.method === "POST") return J(await ai(env, await req.json()));
     if (p === "/stt" && req.method === "POST") return J(await stt(env, req));
     if (p === "/yt") {
