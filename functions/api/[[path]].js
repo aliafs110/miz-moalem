@@ -5,7 +5,17 @@
 // /img ساخت تصویر برای اینستاگرام ← FLUX (Workers AI)
 const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET,POST,OPTIONS", "Access-Control-Allow-Headers": "Content-Type" };
 const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" } });
-const TEXT_MODELS = ["@cf/google/gemma-3-12b-it", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"];
+const TEXT_MODELS = ["@cf/meta/llama-3.3-70b-instruct-fp8-fast", "@cf/meta/llama-4-scout-17b-16e-instruct"];
+function cfOut(r) {
+  if (!r) return "";
+  if (typeof r.response === "string") return r.response;
+  if (r.response && typeof r.response === "object") return JSON.stringify(r.response);
+  const c = r.choices?.[0]?.message?.content;
+  if (typeof c === "string") return c;
+  if (Array.isArray(c)) return c.map(x => x.text || "").join("");
+  if (r.result) return cfOut(r.result);
+  return "";
+}
 
 async function gemini(env, parts, { system, json, temp, model }) {
   const key = env.GEMINI_API_KEY; if (!key) throw new Error("no gemini key");
@@ -37,8 +47,9 @@ async function cfText(env, { system, prompt, json, temp }) {
         messages: [...(system ? [{ role: "system", content: system }] : []), { role: "user", content: prompt + (json ? "\n\nReturn ONLY valid JSON." : "") }],
         temperature: temp ?? 0.8, max_tokens: 4096
       });
-      const t = typeof r.response === "string" ? r.response : JSON.stringify(r.response);
+      const t = cfOut(r);
       if (t) return { text: t, by: "Cloudflare AI" };
+      last = "empty: " + JSON.stringify(r).slice(0, 200);
     } catch (e) { last = String(e.message || e); }
   }
   throw new Error(last || "cf ai failed");
@@ -103,7 +114,7 @@ export async function onRequest({ request: req, env }) {
       const out = {};
       for (const m of TEXT_MODELS) {
         const t0 = Date.now();
-        try { const r = await env.AI.run(m, { messages: [{ role: "user", content: "Say hello in Persian in 5 words. Return JSON {\"t\":\"...\"}" }], max_tokens: 100 }); out[m] = { ms: Date.now() - t0, type: typeof r.response, r: JSON.stringify(r).slice(0, 300) }; }
+        try { const r = await env.AI.run(m, { messages: [{ role: "user", content: "Say hello in Persian in 5 words. Return JSON {\"t\":\"...\"}" }], max_tokens: 100 }); out[m] = { ms: Date.now() - t0, type: typeof r.response, text: cfOut(r).slice(0, 200) }; }
         catch (e) { out[m] = { ms: Date.now() - t0, error: String(e.message || e) }; }
       }
       return J(out);
