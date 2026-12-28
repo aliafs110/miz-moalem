@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-27 07:13",
- "updated_fa": "2026-12-27 ساعت 07:13 (تهران)",
+ "updated": "2026-12-28 07:21",
+ "updated_fa": "2026-12-28 ساعت 07:21 (تهران)",
  "items": [
+  {
+   "title": "Children in ICE detention denied meaningful education, court filings show",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSjd0eFhLS2pmY3AzRXZDXzhVZk9BWVEwRG5DVzhuckx0ZGxSempVV1ZFR182c3hfMUthaVFhazhsQXhBRnlkYTgwbmxidnpjcXdBRE5fRElwMEZvZXpGSDNBdE5iR01zeTlCYlZaczZxQlB1V2hBZW9kMWYzRDRVZ1NLdw?oc=5",
+   "source": "LA Local",
+   "summary": "",
+   "topic": "آموزش زبان به کودک",
+   "ts": 1798414200.0,
+   "date": "2026-12-27",
+   "fa_title": "کودکان در بازداشت‌های ICE المدارس بدون آموزش معنا",
+   "fa_summary": "فایل‌های دادگاه نشان می‌دهد که کودکان در بازداشت‌های ICE به آموزش معنادار پúd نمانده‌اند."
+  },
+  {
+   "title": "Autism’s many genetic causes may share a surprising biological connection",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+   "source": "",
+   "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.",
+   "topic": "رشد کودک",
+   "ts": 1798332366.0,
+   "date": "2026-12-26",
+   "fa_title": "بیشریختگان Autism many genetic causes may share a surprising biological connection",
+   "fa_summary": "علممندان کشف کرده‌اند که گونی‌های ژنتیکی مختلف Autism بسیاری از فرآیندهای یکسان را در کن developmentalearly moz dar موش قطع کرده‌اند. در عجیب، بسیاری از این قطع‌ها ظاهراً تأخیرهای موقتی در گذرآوری neurodevelopmental هستند، شاید فرصت‌های جدیدی برای ورودNIHsingearly بررسی کنند."
+  },
   {
    "title": "Student Tackles Access as a Design Problem",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS3UxWjJFN0RLM1R3MHZITTRXMGlObV9QdFpjSVkzTXpsTzEzUktIcU5Fak9fX2l0TlFuZXFNX1JucmtXbUMwbmdUTUxNODlMa1dRbTNUR2c0czNtWVBsSFN4OHZ2OVZrTzlkNXJ1WTU2QWE4d2N2ekNJa1BQU0tyVUNYcGk?oc=5",
@@ -9,7 +31,42 @@
    "summary": "",
    "topic": "آموزش زبان به کودک",
    "ts": 1798296675.0,
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "fa_title": "دانشجو به عنوان یک مشکل طراحی دسترسی را حل کرد",
+   "fa_summary": ""
+  },
+  {
+   "title": "UWI researchers honoured for pioneering early childhood programme",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVJ0dzBwUFdreEJpYlpaejdUX1dOUHpFWE5qamd4eEt2UnRUUlRhdlFtajNfdnNWWnVyeGNzUFJzb09pQVNCbXQ5blFqNWludVVJZDIxNTlLRUpEd0hwQklpWnZZeW5sNE94LWxqRU4wRS1JZUgwYndtYklaT193YzJMcHNXUE11YkhzZ0lvb1J0b1IyUndGZFJMUW5SR3RGSlR3LUJRRFVCZ29LYU1N?oc=5",
+   "source": "Jamaica Gleaner",
+   "summary": "",
+   "topic": "آموزش کودک",
+   "ts": 1798265224.0,
+   "date": "2026-12-26",
+   "fa_title": "پژوهشگران UWI به خاطر برنامه پایهlearnچildhood پیشرو振り",
+   "fa_summary": ""
+  },
+  {
+   "title": "Howard Gardner",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LT25Ecno2LXNsbXFyU3E2N3RXb2JIcWt0RUppXzFIZzd4QTM5T2hwNG1kOUtRSUsyUEtEeFkzM3F3bXpvOGRGTjNwbkhreVpQYXFlVjVWNUdDa2xvQ2JTaQ?oc=5",
+   "source": "Britannica",
+   "summary": "",
+   "topic": "گاردنر و هوش‌های چندگانه",
+   "ts": 1798185600.0,
+   "date": "2026-12-25",
+   "fa_title": "Howard Gardner",
+   "fa_summary": ""
+  },
+  {
+   "title": "The care that’s lost in transition for children with autism",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSW1iZUxqMzVTNVp1c3QxckdoNXJMNXVVVDdPQlpTZHN5UTRPMC1LSUhSeXpVR2dqaUpjOEtJNExwaEJuSTBvMzhYTDRJWkRpUWVLNm04aXFERjhfeVhmRnZrMXZNSjRFeUE3aHEtR21SNUdFTWs3aEhQanRmTWxqVnlDelYwV2VFODhRa29fTlUyOGEwNmRleFVQRQ?oc=5",
+   "source": "The Straits Times",
+   "summary": "",
+   "topic": "اوتیسم",
+   "ts": 1798146000.0,
+   "date": "2026-12-24",
+   "fa_title": "کرب Care lost in transition for children with autism",
+   "fa_summary": ""
   },
   {
    "title": "Careful Integration, Family Engagement Needed in Mathematics (Opinion)",
@@ -45,13 +102,26 @@
    "fa_summary": ""
   },
   {
+   "title": "6 years after Jeff Bezos started a nursery chain in to provide Montessori education in deprived areas, sa",
+   "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxPVTlnQzlYeFo4aXNCV0NURWhEZG53WV9ac2YwS2NQRGpBZzhHWW0zNEZYZ29hdnl4ZnZNYmsxd0NWdjFlQWdHWkl3VkJFQTl5N3FTbUpIRUZSV2d2ZHV2UGdpMzUxdVZ5MHNoNFFBWlBFYWdtdFpseVNiNWRaVkFiNTVtV0dwMGluNkFYc2h1MDlNMnRFdzJ3Wi0wUko1aTZaNXRvVnhZSERjYnBycVQxX01OMUlIeEstcUJPU3JkeWVjV0w0dzlWWnJ4aGY5RTM0NkJ4cjlDMjNFb294a3hVVE4tbnFZVnd6dW1DejI1VXcteEoxbEROV2pieWRaSjdiUkR6RlNqdnpTeng0WEdDdWRFZ2loRmNVbVJ1Wm5nRFh3dkRVekFnSTFBelp4elJEeU1HVUlxaUVKZ0dzUl9ZM2l4NnZyWnB5a3pNV1FOSGs1R3JnUjVoQjMzQXJwcV85bW1oaThzLWxPZzMyUkdqRmhyem51ck9KZHkwRm5fOHQ5SV9Cbm9TY0Q2d3dQVEJ6cWFXWXVlQWFUb1ZEY3fSAaMDQVVfeXFMT2E2b2RTZExLaW5nM3F4M29MNlIwZ21BMGQ2MnhvOTM1Rks0SzdnNndWUEVmM1hKWHNIOG9BZi1LY1ctYlNCcl9OeE4ySkNYVUFkaWtMT1N6QVI3NG1TUUtqVlZKOWwwUzJrclpiVi00VGphTGtvNW9NWEVRUVd3UlhFU3BPRm03bFpweTRrSHRBN0hwQURpRVh3d0FpbmVPbWhLYldBeW1OVzFEdTZpX0I3czhMWUhvYjJTWkdlS2dKb1Q5WTB2Y2REeEstR2Q5Q1pNZHB1bHlFejJvaEJmVzZfOG5ER2pBTzVZay1RV2NaTENCQWFFN2wxUjc0Z0RuOVR0SnEwX1RyT3dHZk9vSDdqRUdLOWNmTHpsbVJhZVhKNjEyVHpGQTN5RVpxNE9qSERLMzZ4TTZpUUdidUpSZl9kRF9sY3ZHSGFGMzVhTjJvSHlVVzdWRmFNLXBMN09ZNlpIZkVuczRQb191bWFfbzJVaEVPbzJxQVdLUHl6M1NBM3pyQ2lYQzhOWkNUV0RHcjJaNGYzMGhiQXBMQU4wckUxeUE?oc=5",
+   "source": "The Times of India",
+   "summary": "",
+   "topic": "مونته‌سوری و رجیو",
+   "ts": 1798119660.0,
+   "date": "2026-12-24",
+   "fa_title": "۶ سال پس از اینکه Jeff Bezos zinc nursery رشته در Districts besoin areas، شروع کرد",
+   "fa_summary": ""
+  },
+  {
    "title": "HISD parent creates new microschool after special education overhaul",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczZla3F2Rm1zVWlzUkxSR0VpTVZQdzJPdGZsX0JNRm9ZU2VzSG55YWJ1QVRGVC1pQXpyYy1GMkhWU3J4TVdXakVkRUxOVVBLbFpFc2FHTkFTWHRGZDE3TngweC1oWWM4SHhSckhvdEk5NF9UcUZETVlaRU9sc2ZBRjBiY0ZNYzZsSHAxM2lrRXpidThGc1Rua2xwZW5zYVFPS1FhcVRjQUYtOWhLNEtmMGhycDE4T2xT?oc=5",
    "source": "Houston Chronicle",
    "summary": "",
    "topic": "اوتیسم",
    "ts": 1798113875.0,
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "fa_title": "پایگاه خانوادگی HISD پس از بازتطبیق آموزشی الخاصة ایجاد کرد",
+   "fa_summary": ""
   },
   {
    "title": "Scientists discover a surprisingly human trait in baboons",
@@ -109,6 +179,17 @@
    "fa_summary": ""
   },
   {
+   "title": "A Bronx mom trusted NYC schools with her autistic daughter. Instead, she got 911 calls.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVTFZcFZSVDE4ZUcwWWVPdGR5cnp2OWZoODJPSnR3MHMxby1mSFZlWHdObERQb2VZWXZmSXBULS1XUXZyOGpYSVBtVk84RUl6Y3Z0QjJJcm03UTRLZ2hLQ28xbGlfcXZiYWUxUnhLYkt0SzhQb1d0UGdNQWk5SnBYTVJNVU1zX1VrNWRPMXhxU1J0bWhZbENhSHdYWnVIV2VseFluWHB1cnZQQ3JNdnVVeXJOTTl3Nk9laTBzNFJ6ZXRhMldXaENYMEh1SG1tdzVBbGdad2FTYks?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "summary": "",
+   "topic": "اوتیسم",
+   "ts": 1798065154.0,
+   "date": "2026-12-23",
+   "fa_title": "میانگین_LOC mom Bronx depended NYC schools autistic daughter. بدل، 911 calls گرفت",
+   "fa_summary": ""
+  },
+  {
    "title": "Why experts say Trump’s plan to pay stay-at-home parents is a 'zero-sum game'",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWDZfcU5DWWYwZW5ZRHlpY2R2WlFUaXR0Z1k3RUZlaE5UdUV2SlBjVnhvR2hxWHZTZXNVVWIzNkZWazQ4ZTFMNTRGbHNSWUkta3FoMFZid3R5RUVxd1J3bE5FWEdDbUtuUm1QelN4czYzdk5zenMxVjZkZ1NibWw0LTFDdWFnbGJJTFNPRXdVNzF5UVpqbHhxTTVPcFB0NjRrOWh5UGJuZlJJNndXdEhR?oc=5",
    "source": "PBS",
@@ -137,7 +218,20 @@
    "summary": "",
    "topic": "یادگیری بازی‌محور",
    "ts": 1798049496.0,
-   "date": "2026-12-23"
+   "date": "2026-12-23",
+   "fa_title": "🎓 چند Empty Education Jobs در لوس آنجلس، از preschool تا Adult Ed",
+   "fa_summary": ""
+  },
+  {
+   "title": "Private autism schools are life-changing for some; when problems arise, parents have few options",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNb1Zobno5dHlOOGo4dW1DeDUxRlVJVWdhZ0pFN0RCRXM0MDhHVDdraS0wbGt6enpTbXJWRE9oY2xaa185OF9sT2VWMmEzeEFneDMxXzhLX0FOSVRFd1hOUmNGT1VWMU5VcWpiV0FfWFcxZzNZblBpeTluLUtXcHNXaHd2ZUw1REJmVGlWcElyRkplOUtpWlNVLUxJWWVZVWx2a1NkZlZiV2s0Sl9XaEtIbjRmTHN1aWMyWkdHTllULU9aczhlb21rYVpLTkVIVWY3TFE5SGJ0am5mbEpBdDE2V1VCd0ozTElLTVpELWIxcjVvd3d3RFZmeGZjdkJDNmFhRURv?oc=5",
+   "source": "The Tribune-Democrat",
+   "summary": "",
+   "topic": "اوتیسم",
+   "ts": 1798044300.0,
+   "date": "2026-12-23",
+   "fa_title": "مصاحبه‌هایی که Autism برای برخی تغییر بخش’é Changing life; وقتی مشکلات در می‌آیند، والدین گزینه-limited ندارند",
+   "fa_summary": ""
   },
   {
    "title": "A Village Dream to 600 Young Learners: Mentorship Programme Transforms a Youth-Led Initiative",
@@ -157,17 +251,8 @@
    "summary": "",
    "topic": "فنلاند",
    "ts": 1798033714.0,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Private autism schools are life-changing for some. When problems arise, parents have few options",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MNDE4b2JZVG1NSkVHazNuWUJFZ3dQLU5aa1RNNGptaEtaajBWV2xidXB1MHNpTWZaSWxzdGx6MjdqUjlNSmFNTk95NzE5QzlJSWpCS1lqOHNiX1ZUVHlJaUQ1T1oyMS1WMWQtRGQwaw?oc=5",
-   "source": "AP News",
-   "summary": "",
-   "topic": "اوتیسم",
-   "ts": 1798027318.0,
    "date": "2026-12-23",
-   "fa_title": "مدرک‌های خودکرده AUTISM تغییر‌سAz life برای برخیهند Proble quando پیش می‌آورند, والدین گزینه‌های کمی دارند",
+   "fa_title": ".Task Force Texas توصیه solitary Agency برای early childhood care.",
    "fa_summary": ""
   },
   {
@@ -199,7 +284,9 @@
    "summary": "",
    "topic": "رشد کودک",
    "ts": 1798020038.0,
-   "date": "2026-12-23"
+   "date": "2026-12-23",
+   "fa_title": "رای chuyênو: Lower barriers to early childhood education",
+   "fa_summary": ""
   },
   {
    "title": "The Changing Landscape Of Early Childhood Education In The New York Metropolitan Area",
@@ -241,7 +328,9 @@
    "summary": "",
    "topic": "آموزش کودک",
    "ts": 1797974033.0,
-   "date": "2026-12-22"
+   "date": "2026-12-22",
+   "fa_title": "So You Want to Drive Down the Cost of Child Care?",
+   "fa_summary": ""
   },
   {
    "title": "FEU boosts student mentorship programs",
@@ -332,6 +421,17 @@
    "fa_summary": ""
   },
   {
+   "title": "In HelloNation, Early Childhood Education Expert Michele McEllroy Explains What Parents Should Ask During a Childcare Tour",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYnFSOVdPU3I1Mi1YbkxOYmdWR3hseFN1aUVaLWctQnVLdnF2V2RsaGRzR3lUVnF6RV9UUDdVWDdaOXA0S21ObTVleUktS0JFdGVTc0lsam5pUFVLSzFGRUFYczdOSlhXa0p2b1VRVmpDWUxyVUFxUWh3N0hKNmpNdW1TTW13el96VS04amI0Z2NtNVE0dnhUV21FRnlNb3NmUU55dWdRcXMxRk5qTGc?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "topic": "رشد کودک",
+   "ts": 1797944400.0,
+   "date": "2026-12-22",
+   "fa_title": "در HelloNation، Michele McEllroy Experts early childhood education Explain چی باید parents During a childcare Tour Request کنند",
+   "fa_summary": ""
+  },
+  {
    "title": "Fear of ICE Enforcement Is Reshaping Early Childhood Experiences in California",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEEyOG1wTk1ZRy1yZzhKTDRFTERNc1hTT0oxdVgwYnZMdXNBQmRMMlZEd2cyZ083a19pSjF5RUVna0VqQTEzaDNqeC00STNJbDBuaFhJRml5RlNqa2UxdXdYTVZ6aEFTbFhWaUg3dU4yd2R1MTZLNEI2MWhrOERNbTRIR0lLSTFLdm5pNk8xY25DZ3FadUx6WnF6NGx0Y3UyVkdROXF4OTlPWUphdElHMmo1aw?oc=5",
    "source": "KQED",
@@ -349,7 +449,9 @@
    "summary": "",
    "topic": "رشد کودک",
    "ts": 1797938711.0,
-   "date": "2026-12-22"
+   "date": "2026-12-22",
+   "fa_title": "UNICEF وイク partners parenting support and present \"Çaganyň saglygy\" mobile app",
+   "fa_summary": ""
   },
   {
    "title": "Ten new fellows selected for the Teachers' Academy",
@@ -380,7 +482,9 @@
    "summary": "",
    "topic": "یادگیری بازی‌محور",
    "ts": 1797913889.0,
-   "date": "2026-12-22"
+   "date": "2026-12-22",
+   "fa_title": "Pilot Rainbow Brushing Lessons Hands-on برای Longer Brushing",
+   "fa_summary": ""
   },
   {
    "title": "State Of Play: Administrative Actions 2026-2027",
@@ -391,6 +495,17 @@
    "ts": 1797900608.0,
    "date": "2026-12-22",
    "fa_title": "State Of Play: Administrative Actions 2026-2027",
+   "fa_summary": ""
+  },
+  {
+   "title": "Head Start Plaintiffs Move to Challenge Trump Administration Rule Eliminating Critical Performance Standards",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMk56X3ktUnFuSkJLUEQ2SXNUbndrU19WY3o3WGZaRTRBNFp5cE5jUFF4MUROa21zMTk3dUxjX29QRTlSM3R0ZW9kNmN3S0t6ZHAtTG5QYUliZ203NUNNeWI3cktYMTEwSkgxT1I4YW9DczZOd01fMGVobnZXVzFMa3ZKV05feXhFOHJaZy1Ka3BnRHl0UTFmZU5nOG93NnM3MmhselR0VmhJOHpKUVdRTGF0SWRnaDNMeUE1M2MxeTdqcnVsTFVPc01HYnM4amMxRGF1SW9nSi1zQldaR3U0dXFB?oc=5",
+   "source": "ACLU of Indiana",
+   "summary": "",
+   "topic": "آموزش کودک",
+   "ts": 1797894737.0,
+   "date": "2026-12-21",
+   "fa_title": "Head Start Plaintiffs Move to Challenge Trump Administration Rule Eliminating Critical Performance Standards",
    "fa_summary": ""
   },
   {
@@ -460,6 +575,17 @@
    "fa_summary": ""
   },
   {
+   "title": "PlaqueSAM—an AI-powered smartphone system for efficient dental plaque detection in preschool children",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnlfZEdDNUdpWDF1TzBCTldrNHF3VUlzb1h2VmZvYlJqSDFOWWdPbGdvZjBXUTlOZmFwbkxmX3JUV0VUSW5GT01fU1ViQ2xOTkZiU2NnZEVKZmR5b0hmWTdweHd2WEhtdVRhU3J3VHBwMTc3NzRrdFM2by1zblAtOFJ0NzNJLVlDeC1RQmRB?oc=5",
+   "source": "Medical Xpress",
+   "summary": "",
+   "topic": "رشد کودک",
+   "ts": 1797867610.0,
+   "date": "2026-12-21",
+   "fa_title": "PlaqueSAM—an AI-powered smartphone system for efficient dental plaque detection in preschool children",
+   "fa_summary": ""
+  },
+  {
    "title": "UW-River Falls hosts 184 high school students for Future Educator Day",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWVRxQ2xQc1Jrc2JJSWJ2U0VKb3N6VUtZVGllRUpqTXhkZGNUNDg0SU1Nb1Zfay1QUEdPQ0VNWmtfWGt2M2FhbXJOYlIyRWptMUI4YXA1S01WLUxrY015Nnd5UGVwXzNvLVlpbUlUSTlYLWpEaWVTTGc4S1R3VTlPWXltVHh5QUxGa0tTdldMSW9meVdtU0pGN1RlNVlIS3M1YktmSXA5WF8za1FzU0NDa205UVdLU1JJNEJWTi14WHdVcUdaNU1fMkFIdlJkU2tMSk41YUdxeFNuc200MzFGT3Fvc09XYlVGeDhjT2tB?oc=5",
    "source": "The Baldwin Bulletin",
@@ -510,7 +636,9 @@
    "summary": "",
    "topic": "مونته‌سوری و رجیو",
    "ts": 1797840000.0,
-   "date": "2026-12-21"
+   "date": "2026-12-21",
+   "fa_title": "Students Arcadia Montessori School Share Holiday Cheer!",
+   "fa_summary": ""
   },
   {
    "title": "These 3 common sleep habits may be quietly aging your brain",
@@ -747,96 +875,6 @@
    "topic": "رشد کودک",
    "ts": 1797598399.0,
    "date": "2026-12-18"
-  },
-  {
-   "title": "Beyond investment: How a community approach can improve education for children under 3",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFeFJhNU5XbHREUGNKTjZvWC1YV0pVejVnSGNBa1NOWTl2Q0kwVTBwT0dCUDNKNmM1bHl1VlY4WThvU01ia21aWFE3SzdlcDlNZWI4UGo5OE44RmxTTHRUbkEtMHpVX3dMZWtJUkh1UHE0RFEtQzZydW5ZdGNmUQ?oc=5",
-   "source": "Phys.org",
-   "summary": "",
-   "topic": "فنلاند",
-   "ts": 1797596404.0,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Fikadu is learning",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95RW5iZC1BbmlWZjhzaWU3SEFvZmdYSFJjTGk5aVZoMTdQeTR5NlpidTlseDgwZlREcU1qRm5Ua0wzS0xxYW9fajZGMmh3MDFOTldUUGJxakVlWUVhb3ZNOW1OeTJBdw?oc=5",
-   "source": "Unicef",
-   "summary": "",
-   "topic": "فنلاند",
-   "ts": 1797591031.0,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Your voice may reveal how fast your brain and body are aging",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-   "source": "",
-   "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects ",
-   "topic": "رشد کودک",
-   "ts": 1797590859.0,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "AI literacy and learning engagement among early childhood education undergraduates: a multiple mediation study grounded in social cognitive theory",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xdWx6SmhyWThUN3BIY0h0ekotTmNlM05vaVBIMXRlWEVFc3pMYkw3RzY0UkNwSDdObHhiRjVfNmxLcDQxYjFDVVhhaXBYaGVSb2RBZWJtaDZ2dVZJZjFz?oc=5",
-   "source": "Nature",
-   "summary": "",
-   "topic": "آموزش کودک",
-   "ts": 1797587266.0,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "New federal Head Start rules could reshape early education for thousands of Texas families",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOGJGYkJDTUYtTzRPbjYwNmV6aFhUSTZUR3E0em5WOHhUT0VqTnM5cUZFQkxLbzhMNm80elduRk1NVlBBclpOQXU5alMtbnB4d09na2JrbE9mb2xMcFZIeXFORlBRWmg1VjJpenA5dUJnbTFYOEhBbUdQU2FtUU5VME1hV29UWmhLX29hXzFJVU9MWmxRSGczdzZZVVBGMnJUMDEwUmlKYWl1MXhtVlpYMGJ3MmtjbkNXVkFENWwtbnZQQzM4UkFvNTNRQkVhOEZ0S3lBNnljd0hQWm02bTdUMHY0TjFRWG9DWlI1VllpYzY0SDlqNnowNVE0Q1FrUHdB?oc=5",
-   "source": "Denton Record-Chronicle",
-   "summary": "",
-   "topic": "فنلاند",
-   "ts": 1797580800.0,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Bringing Juilliard into the Primary Classroom: When teachers become students again",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjBQbFZMVnVyOGpBbi1oeVdORU9UQXc1V1B5bTVfM1FKRVc2TnpGbzBfOTg1bWJvMV9BNERxWUVDZDcyeDhjWndqZWZsNERWM04xTnBiYS00eC1tNTA2dXJsdGY1bW1nOXhCUmJUU2t0QmRnd2NOb1RBMXotb1UxNnFxV05QVjhpSUtta3plTW9pSUdqTDNGaWRR?oc=5",
-   "source": "Nord Anglia Education",
-   "summary": "",
-   "topic": "آموزش زبان به کودک",
-   "ts": 1797580800.0,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "As Definition Evolves, CDC Revises Profound Autism Estimate",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjhXcWdsbXV2SWhGTmpwZURPR0M3ckpCVkFBRjFGbzhzcE0tTGd1SzMtX1JkaC00WXEtcjdQTDh6ZWt0cHpuT2lmdnFWYnFfWkdHV19OZ2lkZVNicWFwd1JYbmN3eVNQdzBiUGpHeUxGR1BGRHAyOV9KZ2pydEx2TkdMN3M1eEY4Ump0UWxUZndwelVyOTNRdUFORXNPM29lX2RGUktIZ2JaM3Y0?oc=5",
-   "source": "Disability Scoop",
-   "summary": "",
-   "topic": "اوتیسم",
-   "ts": 1797564700.0,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Enroll now for Antioch Recreation Dept’s Winter Preschool Academy",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFczU3VMQk1OZWZ6MzA5enZzVjdZVnpzU0V6WDlFZURnNDlzYUNjOUxKUnhLa3hQR2FjMnVVMWZNUkFPQmh4M2p0SkxpenFxQkxtWHBOS2s5TDdCbzZyeVVBRjctenk0QjBVRXB4MUxHRDB3TVRCQkgwRzk4aUVrNjNmcXFyR1lEejA4WlF3QXlwQnZuV0tUSm80NmVCU1Zi?oc=5",
-   "source": "Antioch Herald",
-   "summary": "",
-   "topic": "یادگیری بازی‌محور",
-   "ts": 1797548859.0,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Finland accuses Russia of targeting government Signal accounts",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNazBBVjZMWjhaUzRHa3RCc3hqMG1vRFpKdDFZdXNGZ1ZxaVZ2ejlVdEd1TV94OG9vVWNwZUFpZmktUE1fRTZfNmNKZHM2UEFadDg2V0Nlc0FRblpsYk5vSTFNdGRsNm5KbEVUUVd3azlkT1ZrNk1LMEJQTW9oN0Uyck8tVmJScEdPQkNfR3hn?oc=5",
-   "source": "Ticker News",
-   "summary": "",
-   "topic": "فنلاند",
-   "ts": 1797539162.0,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "'The tone of a robot': What early childhood educators think about using AI",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01RkxzQ1lFWDhDRWNtY0FKbmdCSW5lYlpsNnhwX0RnV0xlb0s5Qzd1djBOQXFGYUo3ckE5V1pLal9iYzZXMW5FYTZrckVyZUxLT0xHdEY3V3R6aWVpRXEyb2p1VGVTQ1dtOXk0eDZ6TG1mZw?oc=5",
-   "source": "Phys.org",
-   "summary": "",
-   "topic": "آموزش کودک",
-   "ts": 1797531611.0,
-   "date": "2026-12-17"
   }
  ],
  "daily": null
